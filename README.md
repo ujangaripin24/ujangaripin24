@@ -50,6 +50,10 @@
   <img width="5" />
   <img title="Spring Boot" src="https://ujangaripin24.github.io/img/icon/Spring-Boot.svg" height="35" alt="Spring Boot Framework"  />
     <img width="5" />
+  <img title="Laravel" src="https://ujangaripin24.github.io/img/icon/Laravel.svg" height="35" alt="Laravel Framework"  />
+    <img width="5" />
+  <img title="Elysia.js" src="https://ujangaripin24.github.io/img/icon/Elysiajs.svg" height="35" alt="Elysiajs Framework"  />
+    <img width="5" />
   <img title="MySQL" src="https://ujangaripin24.github.io/img/icon/My-SQL.svg" height="35" alt="MySQL"  />
   <img width="5" />
   <img title="PostgreSQL" src="https://ujangaripin24.github.io/img/icon/PostGIS.svg" height="35" alt="PostgreSQL"  />
@@ -77,6 +81,8 @@
 <h3>Cloud Web Service & CI/CD</h3>
   <img width="5" />
   <img title="AWS" src="https://ujangaripin24.github.io/img/icon/AWS.svg" height="35" alt="AWS"  />
+  <img width="5" />
+  <img title="GCP" src="https://ujangaripin24.github.io/img/icon/GCP.svg" height="35" alt="GCP"  />
   <img width="5" />
   <img title="Mongo DB" src="https://ujangaripin24.github.io/img/icon/MINIO.svg" height="35" alt="MINIO S3"  />
   <img width="5" />
