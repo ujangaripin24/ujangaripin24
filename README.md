@@ -3,15 +3,15 @@
 
 ![](./assets/header_.png)
 
-<h3 align="center">Passionate frontend developer from Indonesia With More than Two Work Experiences</h3>    
+<h3 align="center">Passionate Software Developer from Indonesia With More than Six Year Experiences In Industry</h3>    
 
-- 🌱 I’m currently learning **Rust, Python and Microservice Architecture**  
+- 🌱 I’m currently learning **Big Scale System and Microservice**  
   
-- 👯 I’m looking to collaborate on **Backend developer and UI/UX**  
+- 👯 I’m looking to collaborate on **Project-Project Large Scale System**  
   
-- 👨‍💻 All of my projects are available at [https://ujangaripin24-portofolio.vercel.app/](https://ujangaripin24-portofolio.vercel.app/)
+- 👨 All of my projects are available at [https://ujangaripin24-portofolio.vercel.app/](https://ujangaripin24-portofolio.vercel.app/)
   
-- 💬 Ask me about **Vue, react, angular and all about programming**  
+- 💬 Feel free to ask me about **VUE, React, Angular, Express.js, Gin (Golang) and Spring Boot**  
   
 - 📫 How to reach me **ujangarifin06@gmail.com**
 
@@ -19,78 +19,86 @@
 ##
 
 <div align="left">
-<h3>Frontend Framework & Tools</h3>
+<h3>Frontend Framework</h3>
   <img title="Vue" src="https://ujangaripin24.github.io/img/icon/Vue.svg" height="35" alt="Vue Framework"  />
-  <img width="5" />
   <img title="React" src="https://ujangaripin24.github.io/img/icon/React.svg" height="35" alt="React Framework"  />
-  <img width="5" />
   <img title="Angular" src="https://ujangaripin24.github.io/img/icon/Angular.svg" height="35" alt="Angular Framework"  />
-  <img width="5" />
   <img title="Next.JS" src="https://ujangaripin24.github.io/img/icon/Next.svg" height="35" alt="Next.JS Framework"  />
-    <img width="5" />
-  <img title="State Management Vuex" src="https://ujangaripin24.github.io/img/icon/Vuex.svg" height="35" alt="State Management Vuex"  />
-  <img width="5" />
-  <img title="State Management Redux" src="https://ujangaripin24.github.io/img/icon/Redux.svg" height="35" alt="State Management Redux"  />
-  <img width="5" />
-  <img title="Unit Testing Vitest" src="https://ujangaripin24.github.io/img/icon/Vitest.svg" height="35" alt="State Management Vitest"  />
-  <img width="5" />
-  <img title="Unit Testing Jasmine" src="https://ujangaripin24.github.io/img/icon/Jasmine.svg" height="35" alt="State Management Jasmine"  />
-  <img width="5" />
-  <img title=" Leaflet" src="https://ujangaripin24.github.io/img/icon/Leaflet.svg" height="35" alt="Leaflet"  />
-  <img width="5" />
 </div>
 
 ##
 
 <div align="left">
-<h3>Backend Framework & Database</h3>
+<h3>Mobile Framework</h3>
+  <img title="Flutter" src="https://ujangaripin24.github.io/img/icon/Flutter.svg" height="35" alt="Flutter Framework"  />
+  <img title="React-Native" src="https://ujangaripin24.github.io/img/icon/React-Native.svg" height="35" alt="React-Native Framework"/>
+  <img title="Ionic" src="https://ujangaripin24.github.io/img/icon/Ionic.svg" height="35" alt="Ionic Framework"/>
+</div>
+
+##
+
+<div align="left">
+<h3>Backend Framework </h3>
   <img title="Express" src="https://ujangaripin24.github.io/img/icon/Express.svg" height="35" alt="Express Framework"  />
-  <img width="5" />
   <img title="Golang" src="https://ujangaripin24.github.io/img/icon/Golang.svg" height="35" alt="Gin Framework"  />
-  <img width="5" />
   <img title="Spring Boot" src="https://ujangaripin24.github.io/img/icon/Spring-Boot.svg" height="35" alt="Spring Boot Framework"  />
-    <img width="5" />
-  <img title="Laravel" src="https://ujangaripin24.github.io/img/icon/Laravel.svg" height="35" alt="Laravel Framework"  />
-    <img width="5" />
-  <img title="Elysia.js" src="https://ujangaripin24.github.io/img/icon/Elysiajs.svg" height="35" alt="Elysiajs Framework"  />
-    <img width="5" />
+</div>
+
+##
+
+<div align="left">
+<h3>Database</h3>
   <img title="MySQL" src="https://ujangaripin24.github.io/img/icon/My-SQL.svg" height="35" alt="MySQL"  />
-  <img width="5" />
+  <img title="POSTGRESQL" src="https://ujangaripin24.github.io/img/icon/POSTGRESQL.svg" height="35" alt="POSTGRESQL"  />
   <img title="PostgreSQL" src="https://ujangaripin24.github.io/img/icon/PostGIS.svg" height="35" alt="PostgreSQL"  />
-  <img width="5" />
   <img title="Mongo DB" src="https://ujangaripin24.github.io/img/icon/Mongodb.svg" height="35" alt="Mongo DB"  />
-  <img width="5" />
   <img title="Redis" src="https://ujangaripin24.github.io/img/icon/REDIS.svg" height="35" alt="Redis"  />
 </div>
 
 ##
 
 <div align="left">
-<h3>Mobile Framework & Hybrid App</h3>
-  <img width="5" />
-  <img title="Flutter" src="https://ujangaripin24.github.io/img/icon/Flutter.svg" height="35" alt="Flutter"  />
-  <img width="5" />
-  <img title="React-Native" src="https://ujangaripin24.github.io/img/icon/React-Native.svg" height="35" alt="React-Native"  />
-  <img width="5" />
-  <img title="Ionic" src="https://ujangaripin24.github.io/img/icon/Ionic.svg" height="35" alt="Ionic"  />
+<h3>Devops Tools & Infrastructure</h3>
+  <img title="Docker" src="https://ujangaripin24.github.io/img/icon/Docker.svg" height="35" alt="Docker"  />
+  <img title="Kubernetes" src="https://ujangaripin24.github.io/img/icon/Kubernetes.svg" height="35" alt="Kubernetes"  />
+  <img title="Terraform" src="https://ujangaripin24.github.io/img/icon/Terraform.svg" height="35" alt="Terraform"  />
+  <img title="Kong" src="https://ujangaripin24.github.io/img/icon/Kong.svg" height="35" alt="Kong"  />
+  <img title="RabbitMQ" src="https://ujangaripin24.github.io/img/icon/RabbitMQ.svg" height="35" alt="RabbitMQ"  />
+  <img title="Prometheus" src="https://ujangaripin24.github.io/img/icon/Prometheus.svg" height="35" alt="Prometheus"  />
+  <img title="Grafana" src="https://ujangaripin24.github.io/img/icon/Grafana.svg" height="35" alt="Grafana"  />
+  <img title="MINIO" src="https://ujangaripin24.github.io/img/icon/MINIO.svg" height="35" alt="MINIO"  />
+  <img title="Elasticsearch" src="https://ujangaripin24.github.io/img/icon/Elasticsearch.svg" height="35" alt="Elasticsearch"  />
+  <img title="Nominatim" src="https://ujangaripin24.github.io/img/icon/Nominatim.svg" height="35" alt="Nominatim"  />
+  <img title="OSRM" src="https://ujangaripin24.github.io/img/icon/OSRM.svg" height="35" alt="OSRM"  />
+  <img title="Oauth2" src="https://ujangaripin24.github.io/img/icon/Oauth2.svg" height="35" alt="Oauth2"  />
+</div>
+
+##
+
+<div align="left">
+<h3>CI/CD</h3>
+  <img title="Github Workflows" src="https://ujangaripin24.github.io/img/icon/Github.svg" height="35" alt="Github Workflows"  />
+  <img title="JENKINS" src="https://ujangaripin24.github.io/img/icon/JENKINS.svg" height="35" alt="JENKINS"  />
+</div>
+
+##
+
+<div align="left">
+<h3>Testing Unit & Testing Security</h3>
+  <img title="Jasmine" src="https://ujangaripin24.github.io/img/icon/Jasmine.svg" height="35" alt="Jasmine"  />
+  <img title="Jest" src="https://ujangaripin24.github.io/img/icon/Jest.svg" height="35" alt="Jest"  />
+  <img title="Vitest" src="https://ujangaripin24.github.io/img/icon/Vitest.svg" height="35" alt="Vitest"  />
+  <img title="SQLMap" src="https://ujangaripin24.github.io/img/icon/SQLMap.svg" height="35" alt="SQLMap"  />
+  <img title="BurpSuite" src="https://ujangaripin24.github.io/img/icon/BurpSuite.svg" height="35" alt="BurpSuite"  />
+  <img title="OWASP" src="https://ujangaripin24.github.io/img/icon/OWASP.svg" height="35" alt="OWASP"  />
 </div>
 
 ##
 
 <div align="left">
 <h3>Cloud Web Service & CI/CD</h3>
-  <img width="5" />
   <img title="AWS" src="https://ujangaripin24.github.io/img/icon/AWS.svg" height="35" alt="AWS"  />
-  <img width="5" />
   <img title="GCP" src="https://ujangaripin24.github.io/img/icon/GCP.svg" height="35" alt="GCP"  />
-  <img width="5" />
-  <img title="Mongo DB" src="https://ujangaripin24.github.io/img/icon/MINIO.svg" height="35" alt="MINIO S3"  />
-  <img width="5" />
-  <img title="Docker" src="https://ujangaripin24.github.io/img/icon/Docker.svg" height="35" alt="Docker"  />
-  <img width="5" />
-  <img title="Github Workflows" src="https://ujangaripin24.github.io/img/icon/Github.svg" height="35" alt="Github Workflows"  />
-  <img width="5" />
-  <img title="JENKINS" src="https://ujangaripin24.github.io/img/icon/JENKINS.svg" height="35" alt="JENKINS"  />
 </div>
 
 ##
@@ -125,5 +133,3 @@
 <div align="center">
   <img src="./assets/2GU.gif" width="250" height="250" />
 </div>
-
-[![](https://capsule-render.vercel.app/api?type=waving&color=306998&height=120&section=footer)](https://capsule-render.vercel.app/api?type=waving&color=00008B&height=120&section=footer)
