@@ -5,7 +5,7 @@
 
 <h3 align="center">Passionate Software Developer from Indonesia With More than Six Year Experiences In Industry</h3>    
 
-- 🌱 I’m currently learning **Big Scale System and Microservice**  
+- 🌱 I’m currently learning **Large Scale System and Microservice**  
   
 - 👯 I’m looking to collaborate on **Project-Project Large Scale System**  
   
@@ -96,7 +96,7 @@
 ##
 
 <div align="left">
-<h3>Cloud Web Service & CI/CD</h3>
+<h3>Cloud Web Service</h3>
   <img title="AWS" src="https://ujangaripin24.github.io/img/icon/AWS.svg" height="35" alt="AWS"  />
   <img title="GCP" src="https://ujangaripin24.github.io/img/icon/GCP.svg" height="35" alt="GCP"  />
 </div>
