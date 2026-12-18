@@ -5,7 +5,7 @@
 
 <h3 align="center">Passionate Software Developer from Indonesia With More than Seven Year Experiences In Industry</h3>    
 
-- 🌱 I’m currently learning **Big Scale System and Microservice**  
+- 🌱 I’m currently learning **Large Scale System and Microservice**  
   
 - 👯 I’m looking to collaborate on **Project-Project Large Scale System**  
   
@@ -98,12 +98,18 @@
 ##
 
 <div align="left">
+<<<<<<< HEAD
 <h3>Cloud Web Service & CI/CD</h3>
   <img title="AWS" src="https://ujangaripin24.github.io/img/head/AWS.svg" height="35" alt="AWS"  />
   <img title="GCP" src="https://ujangaripin24.github.io/img/head/GCP.svg" height="35" alt="GCP"  />
   <img title="Firebase" src="https://ujangaripin24.github.io/img/head/Firebase.svg" height="35" alt="Firebase"  />
   <img title="Vercel" src="https://ujangaripin24.github.io/img/head/Vercel.svg" height="35" alt="Vercel"  />
   <img title="Render" src="https://ujangaripin24.github.io/img/head/Render.svg" height="35" alt="Render"  />
+=======
+<h3>Cloud Web Service</h3>
+  <img title="AWS" src="https://ujangaripin24.github.io/img/icon/AWS.svg" height="35" alt="AWS"  />
+  <img title="GCP" src="https://ujangaripin24.github.io/img/icon/GCP.svg" height="35" alt="GCP"  />
+>>>>>>> b20acd65c6cf99d229b9434a59924935120b9ef6
 </div>
 
 ##
