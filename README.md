@@ -128,9 +128,8 @@
 
 <div align="left">
 <h3>My Github Stats</h3>
-      <!-- <img src="https://streak-stats.demolab.com?user=ujangaripin24&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  /> -->
-      <!-- <img src="https://github-profile-trophy.vercel.app?username=ujangaripin24&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  /> -->
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ujangaripin24&bg_color=000000&color=ffffff&line=ffffff&point=ff0000&area=true&hide_border=true"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=ujangaripin24&theme=tokyonight&show_icons=true&count_private=true"/>
+  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ujangaripin24&layout=compact&langs_count=12&theme=tokyonight&count_private=true"/>
 </div>
 
 ##
