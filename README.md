@@ -19,26 +19,16 @@
 ##
 
 <div align="left">
-<h3>Frontend Framework</h3>
+<h3>Tech stack</h3>
   <img title="Vue" src="https://ujangaripin24.github.io/img/head/Vue.svg" height="35" alt="Vue Framework"  />
   <img title="React" src="https://ujangaripin24.github.io/img/head/React.svg" height="35" alt="React Framework"  />
   <img title="Angular" src="https://ujangaripin24.github.io/img/head/Angular.svg" height="35" alt="Angular Framework"  />
   <img title="Next.JS" src="https://ujangaripin24.github.io/img/head/Next.js.svg" height="35" alt="Next.JS Framework"  />
-</div>
 
-##
-
-<div align="left">
-<h3>Mobile Framework</h3>
   <img title="Flutter" src="https://ujangaripin24.github.io/img/head/Flutter.svg" height="35" alt="Flutter Framework"  />
   <img title="React-Native" src="https://ujangaripin24.github.io/img/head/React-Native.svg" height="35" alt="React-Native Framework"/>
   <img title="Ionic" src="https://ujangaripin24.github.io/img/head/Ionic.svg" height="35" alt="Ionic Framework"/>
-</div>
 
-##
-
-<div align="left">
-<h3>Backend Framework </h3>
   <img title="Express" src="https://ujangaripin24.github.io/img/head/Express.svg" height="35" alt="Express Framework"  />
   <img title="Gin Gonic" src="https://ujangaripin24.github.io/img/head/Gin-Gonic.svg" height="35" alt="Gin Gonic Framework"  />
   <img title="Spring Boot" src="https://ujangaripin24.github.io/img/head/Spring-Boot.svg" height="35" alt="Spring Boot Framework"  />
