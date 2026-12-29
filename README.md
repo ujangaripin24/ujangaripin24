@@ -59,6 +59,8 @@
   <img title="Prometheus" src="https://ujangaripin24.github.io/img/head/Prometheus.svg" height="35" alt="Prometheus"  />
   <img title="Grafana" src="https://ujangaripin24.github.io/img/head/Grafana.svg" height="35" alt="Grafana"  />
   <img title="Minio S3" src="https://ujangaripin24.github.io/img/head/Minio.svg" height="35" alt="Minio S3"  />
+  <img title="Proxmox" src="https://ujangaripin24.github.io/img/head/Proxmox.svg" height="35" alt="Proxmox"  />
+  <img title="Nginx" src="https://ujangaripin24.github.io/img/head/Nginx.svg" height="35" alt="Nginx"  />
   <img title="Elasticsearch" src="https://ujangaripin24.github.io/img/head/Elasticsearch.svg" height="35" alt="Elasticsearch"  />
   <img title="Nominatim" src="https://ujangaripin24.github.io/img/head/Nominatim.svg" height="35" alt="Nominatim"  />
   <img title="OSRM" src="https://ujangaripin24.github.io/img/head/OSRM.svg" height="35" alt="OSRM"  />
@@ -94,6 +96,7 @@
   <img title="Firebase" src="https://ujangaripin24.github.io/img/head/Firebase.svg" height="35" alt="Firebase"  />
   <img title="Vercel" src="https://ujangaripin24.github.io/img/head/Vercel.svg" height="35" alt="Vercel"  />
   <img title="Render" src="https://ujangaripin24.github.io/img/head/Render.svg" height="35" alt="Render"  />
+  <img title="Supabase" src="https://ujangaripin24.github.io/img/head/Supabase.svg" height="35" alt="Supabase"  />
 </div>
 
 ##
