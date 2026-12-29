@@ -39,7 +39,7 @@
 <div align="left">
 <h3>Database</h3>
   <img title="MySQL" src="https://ujangaripin24.github.io/img/head/MySQL.svg" height="35" alt="MySQL"  />
-  <img title="POSTGRESQL" src="https://ujangaripin24.github.io/img/head/PostGIS.svg" height="35" alt="PostGIS"  />
+  <img title="PostGIS" src="https://ujangaripin24.github.io/img/head/PostGIS.svg" height="35" alt="PostGIS"  />
   <img title="PostgreSQL" src="https://ujangaripin24.github.io/img/head/Postgresql.svg" height="35" alt="PostgreSQL"  />
   <img title="Mongo DB" src="https://ujangaripin24.github.io/img/head/MongoDB.svg" height="35" alt="Mongo DB"  />
   <img title="Redis" src="https://ujangaripin24.github.io/img/head/Redis.svg" height="35" alt="Redis"  />
